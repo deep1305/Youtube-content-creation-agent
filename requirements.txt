@@ -1,0 +1,6 @@
+google-generativeai
+ollama
+openai
+python-dotenv
+streamlit
+tavily-python
